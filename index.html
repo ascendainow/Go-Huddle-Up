@@ -1578,6 +1578,15 @@ body:has(#designerCard[open]){overflow:hidden}
 @media(max-width:800px){#designerCard .creatorWrap{padding:52px 10px 14px}#designerCard .close{top:50px;right:12px}#designerCard .creator{display:block;text-align:center;max-width:500px}#designerCard .creatorPortrait{height:144px;border-radius:24px 24px 50% 50%;border-right:0;border-bottom:4px solid #ff862b}#designerCard .creatorPortrait img{width:100%;height:128%;left:0;transform:translateY(-6px)}#designerCard .creator:hover .creatorPortrait img{transform:translateY(-9px)}#designerCard .creatorCopy{padding:6px 12px 18px}#designerCard .creatorTop,#designerCard .designerLinks{justify-content:center;gap:3px 14px}#designerCard .creatorTop{flex-direction:column-reverse;margin-bottom:4px;font-size:10px}#designerCard .creatorTop img{width:106px;height:70px;margin:0}#designerCard .creator h2{font-size:clamp(32px,8vw,44px)}#designerCard .creator p{font-size:16px}#designerCard .designerLinks a{font-size:15px}}
 @media(max-width:760px){#designerTrigger{text-align:center;font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){#designerCard .creatorPortrait img{transition:none}}
+
+/* v2: headshot anchored to panel bottom so it pops out the top; footer row matches main menu type */
+#designerCard .creatorPortrait img{bottom:0;left:-13%;width:126%;height:auto;max-width:none;max-height:none;object-fit:contain;object-position:center bottom;transform:none}
+#designerCard .creator:hover .creatorPortrait img{transform:translateY(-4px) scale(1.02)}
+.footer-bottom span,#designerTrigger{font-size:.74rem;font-weight:900;letter-spacing:.04em;text-transform:uppercase;line-height:1.4}
+.footer-bottom span{color:rgba(255,255,255,.65)}
+#designerTrigger strong{font-weight:900}
+@media(max-width:800px){#designerCard .creatorWrap{padding-top:96px}#designerCard .creatorPortrait img{left:50%;width:auto;height:150%;transform:translateX(-50%)}#designerCard .creator:hover .creatorPortrait img{transform:translateX(-50%)}}
+@media(max-width:760px){#designerTrigger{font-size:.74rem}}
 </style></head>
 <body>
 <header class="header">
